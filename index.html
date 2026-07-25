@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分岐ゲーム</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Retro Japanese Font -->
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Audio elements -->
+        <audio id="bgm1" src="harunokittin.mp3" loop></audio>
+        <audio id="bgm2" src="kawagutu.mp3" loop></audio>
+        <audio id="se-dialogue" src="se_shot_001.wav"></audio>
+        <audio id="se-choice" src="se_select_009.wav"></audio>
+
+        <!-- Screens -->
+        <div id="title-screen">
+            <img src="title.PNG" alt="Title">
+            <div class="start-text">クリックしてスタート</div>
+        </div>
+
+        <div id="game-screen" class="hidden">
+            <!-- Background / Tanabe Image -->
+            <img id="tanabe-img" src="tujou_toji.PNG" alt="Tanabe">
+            
+            <!-- Affinity Bar -->
+            <div id="affinity-ui">
+                <div class="affinity-label">好感度</div>
+                <div class="affinity-bar-bg">
+                    <div id="affinity-bar-fill"></div>
+                </div>
+            </div>
+
+            <!-- Enokida Wipe -->
+            <div id="enokida-wipe">
+                <img src="enokida.PNG" alt="Enokida">
+            </div>
+
+            <!-- Dialogue Box -->
+            <div id="dialogue-container">
+                <div id="speaker-name">榎田</div>
+                <div id="dialogue-text"></div>
+            </div>
+            
+            <!-- Choice Box -->
+            <div id="choice-container" class="hidden"></div>
+            
+            <!-- Mission Text Overlay -->
+            <div id="mission-overlay" class="hidden"></div>
+        </div>
+
+        <!-- Epilogue Screen -->
+        <div id="epilogue-screen" class="hidden">
+            <div id="epilogue-text"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
